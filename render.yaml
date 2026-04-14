@@ -1,14 +1,17 @@
 services:
   - type: web
-    name: store-api
+    name: store-calculators-api
     runtime: python
+    plan: starter
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
     envVars:
       - key: DATABASE_URL
         fromDatabase:
-          name: store-db
+          name: store-calculators-db
           property: connectionString
 
 databases:
-  - name: store-db
+  - name: store-calculators-db
+    plan: starter
