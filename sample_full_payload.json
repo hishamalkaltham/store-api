@@ -1,0 +1,47 @@
+
+{
+  "cogs": {
+    "product_cost": 50,
+    "manufacturing_cost": 10,
+    "packaging_cost": 5,
+    "shipping_cost": 7
+  },
+  "break_even": {
+    "fixed_costs": 1000,
+    "selling_price": 120,
+    "variable_cost": 60
+  },
+  "conversion": {
+    "visitors": 1000,
+    "buyers": 25
+  },
+  "cac": {
+    "marketing_cost": 500,
+    "new_customers": 20
+  },
+  "roas": {
+    "ad_revenue": 2500,
+    "ad_spend": 500
+  },
+  "sell_through": {
+    "units_sold": 80,
+    "units_received": 100
+  },
+  "retention": {
+    "customers_start": 100,
+    "customers_end": 120,
+    "new_customers": 30
+  },
+  "bounce": {
+    "bounced_visits": 300,
+    "total_visits": 1000
+  },
+  "gmroi": {
+    "gross_margin": 1500,
+    "average_inventory_cost": 700
+  },
+  "budget": {
+    "total_income": 10000,
+    "total_expenses": 6300
+  }
+}
